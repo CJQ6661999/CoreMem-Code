@@ -1,0 +1,48 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Experiment outputs (should not be in anonymous repo)
+results/
+logs/
+*.log
+checkpoints/
+
+# Cache directories
+.cache/
+*.cache
+
+# Database files generated at runtime
+data/
+*.db
+*.db-journal
+
+# Config with sensitive information
+config.yaml
+config.yml
+
+# Paper materials (separate from code submission)
+paper/
+paper-orc/
+
+# Git
+.git/
